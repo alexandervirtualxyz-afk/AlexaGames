@@ -1,0 +1,76 @@
+{
+  "modo": "canje-v1",
+  "proteccion": "web-v2",
+  "juegos": {
+    "atrapa": {
+      "azul": "c063963fd45546ae594d3529870b8b90b1940f8f206df5e41f2416a0fb1dbdef",
+      "rosa": "c063963fd45546ae594d3529870b8b90b1940f8f206df5e41f2416a0fb1dbdef",
+      "verde": "c063963fd45546ae594d3529870b8b90b1940f8f206df5e41f2416a0fb1dbdef"
+    },
+    "expreso": {
+      "azul": "3624a1935e3a37f0b331683a5e5edef5a8b6139c0066514ba66bd1dc17299c66",
+      "rosa": "3624a1935e3a37f0b331683a5e5edef5a8b6139c0066514ba66bd1dc17299c66",
+      "verde": "3624a1935e3a37f0b331683a5e5edef5a8b6139c0066514ba66bd1dc17299c66"
+    },
+    "dispara": {
+      "azul": "b30be06ef864d020e80cad747eafe57d7f6b71164ccd3d8338925e8d26c8316a",
+      "rosa": "b30be06ef864d020e80cad747eafe57d7f6b71164ccd3d8338925e8d26c8316a",
+      "verde": "b30be06ef864d020e80cad747eafe57d7f6b71164ccd3d8338925e8d26c8316a"
+    },
+    "caida": {
+      "azul": "4b6e50bc78c5af389dd014023aec44697e2b33b395bac7d7ae57ae29f5b08ad9",
+      "rosa": "4b6e50bc78c5af389dd014023aec44697e2b33b395bac7d7ae57ae29f5b08ad9",
+      "verde": "4b6e50bc78c5af389dd014023aec44697e2b33b395bac7d7ae57ae29f5b08ad9"
+    },
+    "escape": {
+      "magico": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753",
+      "electrico": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753",
+      "fuego": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753",
+      "hielo": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753",
+      "miel": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753",
+      "atigrado": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753",
+      "conejo": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753",
+      "mariposa": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753",
+      "roca": "c0db985265596caa2d0d8ef11ccbb88f00cb363388e062de8c08e0bff5809753"
+    },
+    "cartas": {
+      "magico": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e",
+      "electrico": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e",
+      "fuego": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e",
+      "hielo": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e",
+      "miel": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e",
+      "atigrado": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e",
+      "conejo": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e",
+      "mariposa": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e",
+      "roca": "5cfbcf8bab28740bee725823f685c2aef83154a4a0577012c7b226dd76d29a1e"
+    },
+    "runner": {
+      "magico": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a",
+      "electrico": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a",
+      "fuego": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a",
+      "hielo": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a",
+      "miel": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a",
+      "atigrado": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a",
+      "conejo": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a",
+      "mariposa": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a",
+      "roca": "269ec9d88cc8ddee17701af450412f50572ffd2c9bad97e337de183ca81b7a4a"
+    },
+    "dance": {
+      "magico": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e",
+      "electrico": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e",
+      "fuego": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e",
+      "hielo": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e",
+      "miel": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e",
+      "atigrado": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e",
+      "conejo": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e",
+      "mariposa": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e",
+      "roca": "f8185ea6bb7fec55e77e108cb10434248719d979aa19abd2c1764df6f878407e"
+    },
+    "skybound": {
+      "sombra": "c4ba28b1abdcd4840cb3089095bbf962dd11cf721adce9cb0df5eae22df97b84",
+      "cristal": "c4ba28b1abdcd4840cb3089095bbf962dd11cf721adce9cb0df5eae22df97b84",
+      "lunar": "c4ba28b1abdcd4840cb3089095bbf962dd11cf721adce9cb0df5eae22df97b84",
+      "dorado": "c4ba28b1abdcd4840cb3089095bbf962dd11cf721adce9cb0df5eae22df97b84"
+    }
+  }
+}

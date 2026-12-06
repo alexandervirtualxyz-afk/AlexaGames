@@ -1,0 +1,119 @@
+The Long Road
+Jake Morgan
+https://github.com/jakemorgangit/Chiptune/blob/main/songs-adventure.js
+https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE
+Adaptación de partitura; instrumentación Web Audio y repetición para superar 60 s.
+
+Village Square
+Jake Morgan
+https://github.com/jakemorgangit/Chiptune/blob/main/songs-adventure.js
+https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE
+Adaptación de partitura; instrumentación Web Audio y repetición para superar 60 s.
+
+Castle Hall
+Jake Morgan
+https://github.com/jakemorgangit/Chiptune/blob/main/songs-adventure.js
+https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE
+Adaptación de partitura; instrumentación Web Audio y repetición para superar 60 s.
+
+Ancient Forest
+Jake Morgan
+https://github.com/jakemorgangit/Chiptune/blob/main/songs-adventure.js
+https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE
+Adaptación de partitura; instrumentación Web Audio y repetición para superar 60 s.
+
+Miami Mice - Synthwave
+Christoph Schansky
+https://github.com/DerBenniBanni/js13k2025_miami_mice/blob/main/music_nd_Sound.md
+https://github.com/DerBenniBanni/js13k2025_miami_mice/blob/main/LICENSE
+Adaptación MIDI de la partitura SoundBox synthwave publicada por el autor; se conservan notas y orden de patrones, no los timbres ni automatización exactos.
+
+Overworld
+Jake Morgan
+https://github.com/jakemorgangit/Chiptune/blob/main/chiptune.js
+https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE
+Partitura arcade original; conversión MIDI, repetición de bucle para superar 60 s, instrumentos adaptados.
+
+Dungeon
+Jake Morgan
+https://github.com/jakemorgangit/Chiptune/blob/main/chiptune.js
+https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE
+Partitura arcade original; conversión MIDI, repetición de bucle para superar 60 s, instrumentos adaptados.
+
+Boss Fight
+Jake Morgan
+https://github.com/jakemorgangit/Chiptune/blob/main/chiptune.js
+https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE
+Partitura arcade original; conversión MIDI, repetición de bucle para superar 60 s, instrumentos adaptados.
+
+Neon Drive
+CTBot000 (PULSEGRID Synth)
+https://github.com/ctbot000/rhythm-game/blob/main/js/songs.js
+https://github.com/ctbot000/rhythm-game/blob/main/LICENSE
+Conversión a MIDI de las secciones y patrones de PULSEGRID; instrumentos y niveles adaptados al sintetizador Alexia.
+
+Cherry Byte
+CTBot000 (PULSEGRID Synth)
+https://github.com/ctbot000/rhythm-game/blob/main/js/songs.js
+https://github.com/ctbot000/rhythm-game/blob/main/LICENSE
+Conversión a MIDI de las secciones y patrones de PULSEGRID; instrumentos y niveles adaptados al sintetizador Alexia.
+
+Midnight Protocol
+CTBot000 (PULSEGRID Synth)
+https://github.com/ctbot000/rhythm-game/blob/main/js/songs.js
+https://github.com/ctbot000/rhythm-game/blob/main/LICENSE
+Conversión a MIDI de las secciones y patrones de PULSEGRID; instrumentos y niveles adaptados al sintetizador Alexia.
+
+Glass Rain
+CTBot000 (PULSEGRID Synth)
+https://github.com/ctbot000/rhythm-game/blob/main/js/songs.js
+https://github.com/ctbot000/rhythm-game/blob/main/LICENSE
+Conversión a MIDI de las secciones y patrones de PULSEGRID; instrumentos y niveles adaptados al sintetizador Alexia.
+
+Minuet in G
+Christian Petzold / Necati Altinbas (fuente)
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/bach-minuet-g.ts
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE
+Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia.
+
+Sonata K. 545
+W. A. Mozart / Necati Altinbas (fuente)
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/mozart-k545.ts
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE
+Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia.
+
+Cello Prelude BWV 1007
+J. S. Bach / Necati Altinbas (fuente)
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/bach-cello-prelude.ts
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE
+Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia.
+
+Eine kleine Nachtmusik
+W. A. Mozart / Necati Altinbas (fuente)
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/mozart-nachtmusik.ts
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE
+Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia.
+
+Für Elise
+L. van Beethoven / Necati Altinbas (fuente)
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/beethoven-fur-elise.ts
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE
+Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia.
+
+Toccata BWV 565
+J. S. Bach / Necati Altinbas (fuente)
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/bach-toccata-d-minor.ts
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE
+Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia.
+
+Symphony No. 40
+W. A. Mozart / Necati Altinbas (fuente)
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/mozart-symphony-40.ts
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE
+Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia.
+
+Symphony No. 5
+L. van Beethoven / Necati Altinbas (fuente)
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/beethoven-symphony-5.ts
+https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE
+Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia.
