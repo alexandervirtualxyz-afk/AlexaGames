@@ -1,1 +1,1 @@
-export const players=[{"id":"82","name":"Artemis","photo":"wafles.jpg","slot":0},{"id":"575","name":"Ooji Karasuma","photo":"wafles.jpg","slot":1},{"id":"1179","name":"Shirogane Noel","photo":"wafles.jpg","slot":2},{"id":"1470","name":"Aoba Suzukaze","photo":"wafles.jpg","slot":3},{"id":"2123","name":"Momiji","photo":"wafles.jpg","slot":4},{"id":"2407","name":"Kurai Kako","photo":"wafles.jpg","slot":5}];
+export const players=[{"id":"82","name":"Artemis","photo":"wafles.jpg","slot":0}];

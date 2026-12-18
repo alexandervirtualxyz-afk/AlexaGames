@@ -1,4 +1,5 @@
-export const W=360,H=520,R=5,MAX=12
+export const W=360,H=520,R=5
+export const limit=c=>c.par+4
 // Original courses, all in world coordinates. Sand slows, water costs one stroke.
 export const courses=[
  {name:'Prado de los Wafles',par:2,tee:[180,447],cup:[180,75],walls:[],sand:[],water:[],trees:[[52,110],[305,245]]},
@@ -30,11 +31,11 @@ export function step(b,c){
   }
  }
  for(const [x,y] of c.trees){const dx=b.x-x,dy=b.y-y,d=Math.hypot(dx,dy),r=17+R;if(d<r&&d>0){const nx=dx/d,ny=dy/d;b.x=x+nx*r;b.y=y+ny*r;const dot=b.vx*nx+b.vy*ny;if(dot<0){b.vx-=1.7*dot*nx;b.vy-=1.7*dot*ny}}}
- if(c.water.some(a=>contains(b.x,b.y,a))){b.x=b.origin[0];b.y=b.origin[1];b.strokes=Math.min(MAX,b.strokes+1);b.vx=b.vy=0;b.moving=false;if(b.strokes>=MAX)b.result='limit';return b.result||'water'}
+ if(c.water.some(a=>contains(b.x,b.y,a))){b.x=b.origin[0];b.y=b.origin[1];b.strokes=Math.min(limit(c),b.strokes+1);b.vx=b.vy=0;b.moving=false;if(b.strokes>=limit(c))b.result='limit';return b.result||'water'}
  const speed=Math.hypot(b.vx,b.vy);
  if(Math.hypot(b.x-c.cup[0],b.y-c.cup[1])<10&&speed<5.5){[b.x,b.y]=c.cup;b.vx=b.vy=0;b.moving=false;b.result='hole';return 'hole'}
  const friction=c.sand.some(a=>contains(b.x,b.y,a)) ? .972 : .9935;b.vx*=friction;b.vy*=friction
- if(Math.hypot(b.vx,b.vy)<.105){b.vx=b.vy=0;b.moving=false;if(b.strokes>=MAX)b.result='limit';return b.result||'stop'}
+ if(Math.hypot(b.vx,b.vy)<.105){b.vx=b.vy=0;b.moving=false;if(b.strokes>=limit(c))b.result='limit';return b.result||'stop'}
  return null
 }
 export function classify(rows){const strokes=rows.reduce((s,r)=>s+r.strokes,0),points=rows.reduce((s,r)=>s+(r.done?Math.max(1,100+(r.par-r.strokes)*20):0),0);const holes=rows.filter(r=>r.done).length
